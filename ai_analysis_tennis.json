@@ -1,37 +1,10 @@
 {
   "success": true,
-  "timestamp": "2026-11-27T17:25:30Z",
+  "timestamp": "2026-11-29T07:59:02Z",
   "threshold": 88,
   "analyzed": 10,
-  "count": 1,
-  "data": [
-    {
-      "match": "E Ribeiro — Roncadelli",
-      "league": "Florianopolis Challenger 2026",
-      "confidence": 88,
-      "verdict": "🔥 СИЛЬНЫЙ",
-      "market": "1X2",
-      "recommended_bet": "П1",
-      "reasoning": "Форма Ribeiro: 5 побед в 10 матчах. Форма Roncadelli: 7 побед в 10 матчах. Покрытие: Clay. H2H: 2-0 в пользу Ribeiro. Травмы: нет данных. Рибейро демонстрирует стабильность на глиняном покрытии, выигрывает ключевые сервисные игры. Ронкаделли проиграл последний матч, но имеет высокий процент выигранных сетов (71%).",
-      "key_factors": [
-        "ФОРМА: конкретные цифры обоих (5/10 и 7/10)",
-        "ПОКРЫТИЕ: Clay",
-        "H2H: 2-0 в пользу Ribeiro",
-        "ТРАВМЫ: нет данных"
-      ],
-      "analysis": {
-        "form_home": "Форма E Ribeiro: 5 побед в 10 матчах",
-        "form_away": "Форма Roncadelli: 7 побед в 10 матчах",
-        "surface": "Clay",
-        "h2h": "2-0 в пользу E Ribeiro",
-        "injuries": "Травмы: нет данных",
-        "fatigue": "Усталость: нет данных"
-      },
-      "odds": "2.1",
-      "result": "win",
-      "result_timestamp": "2026-11-27T17:17:06Z"
-    }
-  ],
+  "count": 0,
+  "data": [],
   "history": [
     {
       "match": "Cerundolo — Safiullin",
