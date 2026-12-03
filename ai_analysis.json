@@ -1,12 +1,10 @@
 {
   "success": true,
-  "timestamp": "2026-11-30T15:28:47Z",
+  "timestamp": "2026-12-03T15:43:47Z",
   "threshold": 78,
-  "analyzed": 10,
-  "count": 1,
-  "data": [
-    
-  ],
+  "analyzed": 8,
+  "count": 0,
+  "data": [],
   "history": [
     {
       "match": "Лyon — Rennes",
