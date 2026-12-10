@@ -1,11 +1,36 @@
 {
   "success": true,
-  "timestamp": "2026-12-03T15:57:54Z",
+  "timestamp": "2026-12-10T16:44:49Z",
   "threshold": 78,
   "analyzed": 8,
-  "count": 3,
+  "count": 1,
   "data": [
-    
+    {
+      "match": "Leverkusen — Besiktas",
+      "league": "UEFA Europa League",
+      "confidence": 85,
+      "verdict": "🔥 СИЛЬНЫЙ",
+      "market": "1X2",
+      "recommended_bet": "П1",
+      "reasoning": "Деньги: 89.2% на П1 при кэфе 1.49 (объём £13370) — сильный value bet. Форма: Leverkusen 4 победы в 5 матчах (2.2 гола/матч), Besiktas 4 победы в 5 (1.1 пропущенных). Травмы: Leverkusen без Martinez, Andrich, Terrier; Besiktas без Vlahovic, Murillo, Agbadou. H2H: Leverkusen выиграл 2-1 в единственной встрече. Уверенность 85% из-за доминирования в денежных потоках и H2H.",
+      "key_factors": [
+        "ДЕНЬГИ: 89.2% на П1 при объёме £13370",
+        "ФОРМА: Leverkusen 4/5, Besiktas 4/5",
+        "ТРАВМЫ: Leverkusen без Martinez, Andrich, Terrier; Besiktas без Vlahovic, Murillo, Agbadou",
+        "H2H: Leverkusen 2-1"
+      ],
+      "analysis": {
+        "money": "Деньги: 89.2% на П1, объём £13370",
+        "form_home": "Форма Leverkusen: 4 победы в 5 матчах, 2.2 гола/матч",
+        "form_away": "Форма Besiktas: 4 победы в 5, 1.1 пропущенных/матч",
+        "injuries": "Травмы: Leverkusen — Martinez, Andrich, Terrier; Besiktas — Vlahovic, Murillo, Agbadou",
+        "motivation": "Мотивация: Leverkusen домашний матч, H2H преимущество",
+        "h2h": "H2H: Leverkusen 2-1, 100% побед в 1 встрече"
+      },
+      "odds": "1.49",
+      "result": "0",
+      "result_timestamp": "2026-12-10T16:42:56Z"
+    }
   ],
   "history": [
     {
